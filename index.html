@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>My study planner</title>
+<meta name="claude:search" content="A dark, minimal daily study planner covering system design, GenAI, discrete maths, data analytics, product management, quant finance, trading, DSA and article reading. Tick tasks each day; missed ones move forward and the schedule re-plans. Every 15 days it opens a revision test on finished topics. Also a habit tracker, study roadmap or quiz app.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0a0a0b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230a0a0b'/%3E%3Cpath d='M9 17l5 5 9-11' fill='none' stroke='%23ededee' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<div class="w">
+<header><div class="top"><nav aria-label="Views"><a href="#today">Day</a><a href="#month">Month</a><a href="#tests">Tests</a><a href="#library">Library</a><a href="#year">Year</a></nav><span id="status" role="status">Loading…</span></div>
+<h1 id="h"></h1><p id="sub" aria-live="polite"></p><div class="track"><b id="fill"></b></div></header>
+<main id="app"></main>
+</div>
+<script src="plan.js"></script><script src="engine.js"></script><script src="quiz.js"></script><script src="app.js"></script>
+</body></html>
